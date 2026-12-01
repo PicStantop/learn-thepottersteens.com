@@ -1,1 +1,26 @@
 
+---
+deployment:
+  tasks:
+    # Where the live staging app lives (the folder that contains app/ and public/)
+    - export DEPLOYPATH=/home/fyphbhcf/staging-learn.thepottersteens.com
+    # Where the learn app sits inside THIS repo.
+    # If learn/ is a subfolder of the main repo, use: learn
+    # If the repo root IS the learn app, use: .
+    - export SRC=learn
+
+    - /bin/mkdir -p $DEPLOYPATH/app $DEPLOYPATH/public/assets $DEPLOYPATH/writable
+
+    # Application code
+    - /bin/cp -R $SRC/app/. $DEPLOYPATH/app/
+
+    # Public entry point and static assets only
+    - /bin/cp $SRC/public/index.php $DEPLOYPATH/public/index.php
+    - /bin/cp -R $SRC/public/assets/. $DEPLOYPATH/public/assets/
+
+    # CLI entry and dependency manifests (needed for cron jobs and for Composer)
+    - /bin/cp $SRC/spark $SRC/composer.json $SRC/composer.lock $DEPLOYPATH/
+
+    # Optional: run new migrations after each deploy (staging only).
+    # Confirm the PHP path in cPanel, and make sure that PHP has intl enabled.
+    # - /opt/cpanel/ea-php82/root/usr/bin/php $DEPLOYPATH/spark migrate
