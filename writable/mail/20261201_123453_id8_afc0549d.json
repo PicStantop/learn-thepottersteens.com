@@ -1,0 +1,7 @@
+{
+    "to": "u_dded4634@example.com",
+    "name": "Pay Learner",
+    "subject": "Refund Processed: REF_RELEASE_1",
+    "html": "<p>Hi Pay Learner,<\/p><p>Your payment (REF_RELEASE_1) has been marked refunded and course access has been revoked.<\/p>",
+    "logged": "2026-12-01T12:34:53+01:00"
+}

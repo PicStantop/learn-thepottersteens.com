@@ -1,0 +1,7 @@
+{
+    "to": "admin@example.com",
+    "name": "Admin",
+    "subject": "Coupon limit race honoured: TPT_D3E51A468661BD83C14F",
+    "html": "<p>Coupon ID 2 exhausted max_uses during payment TPT_D3E51A468661BD83C14F. Sale was honoured and flagged.<\/p>",
+    "logged": "2026-11-30T14:26:33+01:00"
+}

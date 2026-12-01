@@ -1,0 +1,7 @@
+{
+    "to": "admin@example.com",
+    "name": "Admin",
+    "subject": "Payment flagged for manual review: TPT_41B760BBE15C4F8A5EFA",
+    "html": "<p>Reference <strong>TPT_41B760BBE15C4F8A5EFA<\/strong> failed strict verification: currency_mismatch(ps=USD,expected=NGN)<\/p>",
+    "logged": "2026-11-30T14:29:56+01:00"
+}

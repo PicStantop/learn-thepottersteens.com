@@ -1,0 +1,7 @@
+{
+    "to": "u_4797d73a@example.com",
+    "name": "Pay Learner",
+    "subject": "Payment Receipt: Paid Course 100033",
+    "html": "<p>Hi Pay Learner,<\/p><p>Your enrolment in <strong>Paid Course 100033<\/strong> is confirmed. Amount paid: NGN 1,000.33 (Ref: TPT_67D49E44DD98A6786AD4).<\/p>",
+    "logged": "2026-11-30T22:48:13+01:00"
+}
